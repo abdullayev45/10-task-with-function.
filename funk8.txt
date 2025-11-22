@@ -1,0 +1,34 @@
+//ededin polindrom olub olmadigi (funksiya ile)
+#include <iostream>
+using namespace std;
+
+void polindrom(int x){
+    int n;
+    int say;
+    int q;
+    n=x;
+    int m=x;
+    while (n>0){
+        n=n/10;
+        say+=1;
+    }
+    double yeni=0;
+    while (x>0){
+        q=x%10;
+        yeni=yeni*10+(x%10);
+        say=say-1;
+        x=x/10;
+    }
+    if (m==yeni){
+        cout << "polindromdur";
+    }
+    else {
+        cout << "polindrom deyil";
+    }
+}
+
+int main(){
+    int a;
+    cin >>a;
+    polindrom(a);
+}

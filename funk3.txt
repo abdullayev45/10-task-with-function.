@@ -1,0 +1,25 @@
+//3 ededin maksimumu tapan (funksiya ile)
+#include <iostream>
+using namespace std;
+
+void max(int x,int y,int z){
+    if (x>y & x>z){
+        cout << x << endl;
+    }
+    else if (y>x & y>z){
+        cout << y << endl;
+    }
+    else {
+        cout << z << endl;
+    }
+}
+
+int main(){
+    int y;
+    int u;
+    int t;
+    cin >> y;
+    cin >> u;
+    cin >> t;
+    max(y,u,t);
+}

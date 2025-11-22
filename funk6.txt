@@ -1,0 +1,28 @@
+//sade olub olmadigi (funksiya)
+#include <iostream>
+using namespace std;
+
+void sade(int x){
+    int k=0;
+    for (int i=2 ; i <= (x/2)+1 ; i++){
+        if (x==2){
+            cout << "sade";
+            break;
+        }
+        if (x%i==0){
+            k+=1;
+        }
+    }
+    if (k>0){
+        cout << "murekkeb";
+    }
+    else {
+        cout << "sade";
+    }
+}
+
+int main(){
+    int a;
+    cin >> a;
+    sade(a);
+}

@@ -1,0 +1,17 @@
+//lvl 4 task1 (funksiya ile)
+#include <iostream>
+using namespace std;
+
+void cem(int x){
+    int sum=0;
+    for (int i=2; i<=x ; i=i+2){
+        sum=sum+i*i;
+    }
+    cout << sum;
+}
+
+int main(){
+    int a;
+    cin >>a;
+    cem(a);
+}

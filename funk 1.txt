@@ -1,0 +1,17 @@
+//Ededin kvadrat ve kubunu hesablayan (funksiya ile)
+#include <iostream>
+using namespace std;
+
+int a;
+void kv(int a){
+    cout << a*a << endl;
+}
+void kub(int a){
+    cout << a*a*a << endl;
+}
+
+int main(){
+    cin >> a;
+    kv(a);
+    kub(a);
+}

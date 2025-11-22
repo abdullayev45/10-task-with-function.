@@ -1,0 +1,28 @@
+//ededin tersi (funksiya ile)
+#include <iostream>
+using namespace std;
+
+void tersi(int x){
+    int n;
+    int say;
+    int q;
+    n=x;
+    while (n>0){
+        n=n/10;
+        say+=1;
+    }
+    double yeni=0;
+    while (x>0){
+        q=x%10;
+        yeni=yeni*10+(x%10);
+        say=say-1;
+        x=x/10;
+    }
+    cout << yeni;
+}
+
+int main(){
+    int a;
+    cin >>a;
+    tersi(a);
+}

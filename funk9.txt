@@ -1,0 +1,27 @@
+//ededin ikilik formasi (funksiya ile) {xahis edirem string ile islemeyi oyredin, menim kod yazarken en cox islettiyim tipdi onu bilmeyende elim qolum baglanir :(
+#include <iostream>
+#include <string>
+using namespace std;
+
+void binary(int x){
+    string yeni="";
+    int q;
+    while (x>0){
+        q=x%2;
+        if(q==1){
+            yeni="1" +yeni;
+        }
+        else {
+            yeni="0" +yeni;
+        }
+       
+        x=x/2;
+    }
+    cout << yeni;
+}
+
+int main(){
+    int a;
+    cin >> a;
+    binary(a);
+}
